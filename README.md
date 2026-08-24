@@ -58,7 +58,7 @@ The two subprojects are **fully independent**. Each can be run on its own withou
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/NPSNetSHAP.git
+git clone https://github.com/ganchand/NPSNetSHAP.git
 cd NPSNetSHAP
 pip install -r requirements.txt
 ```
