@@ -169,7 +169,7 @@ pip install -r requirements.txt
 If you use this code, please cite:
 
 ```
-[citation placeholder]
+Yaghooti B, Ishrat S, Le HN, Sapkota RP, Murad T, Thakuri DS, Wong DF, Aschenbrenner A, Miller JP, Long JM, Nicol GE, Lenze EJ, Alzheimer's Disease Neuroimaging Initiative, Chand GB. Explainable deep learning reveals distributed neurodegeneration signatures of neuropsychiatric symptoms across the Alzheimer’s continuum. medRxiv 2026. DOI: https://doi.org/10.64898/2026.08.24.26361256.
 ```
 
 ---
